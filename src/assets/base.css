@@ -22,10 +22,9 @@ body {
   transition:
     color var(--transi-fast) var(--bezier-o),
     background-color var(--transi-fast) var(--bezier-o);
-  font-family:
-    Melange Grotesk,
-    sans-serif;
+  font-family: "helvetica-neue-lt-pro", sans-serif;
   font-size: clamp(1rem, 0.8333vw, 1.25rem);
+  font-display: swap;
   line-height: 1.25;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
